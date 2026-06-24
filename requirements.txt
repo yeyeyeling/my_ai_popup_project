@@ -33,9 +33,9 @@ schedule>=1.2.2
 # AI和机器学习核心
 # =======================
 # PyTorch (CPU版本 - 生产环境推荐)
-torch>=2.5.0
-torchvision>=0.20.0
-torchaudio>=2.5.0
+torch>=2.12.1
+torchvision>=0.27.1
+torchaudio>=2.11.0
 
 # 本地LLM支持
 ollama>=0.3.0
@@ -44,24 +44,24 @@ ollama>=0.3.0
 # 人脸识别和处理
 # =======================
 # InsightFace - 人脸分析核心 (固定版本保证稳定性)
-insightface==0.7.3
+insightface==1.0.1
 
 # 人脸识别库
 face-recognition>=1.3.0
-dlib>=19.24.0
+dlib>=20.0.1
 
 # 深度人脸分析
-deepface>=0.0.90
+deepface>=0.0.100
 
 # 面部网格检测
-mediapipe>=0.10.15
+mediapipe>=0.10.35
 
 # ONNX推理加速 (兼容性版本)
-onnxruntime>=1.17.0
+onnxruntime>=1.27.0
 
 # 文本生成和扩散模型
-transformers>=4.46.0
-diffusers>=0.31.0
+transformers>=5.12.1
+diffusers>=0.38.0
 
 # =======================
 # 图像和视频处理
@@ -173,9 +173,9 @@ pyobjc>=10.0; sys_platform == 'darwin'
 # GPU支持 (可选 - 根据需要取消注释)
 # =======================
 # CUDA 12.1 支持 (生产环境请根据硬件选择)
-# torch>=2.5.0+cu121; sys_platform == 'linux' or sys_platform == 'win32'
-# torchvision>=0.20.0+cu121; sys_platform == 'linux' or sys_platform == 'win32'
-# torchaudio>=2.5.0+cu121; sys_platform == 'linux' or sys_platform == 'win32'
+# torch>=2.12.1+cu121; sys_platform == 'linux' or sys_platform == 'win32'
+# torchvision>=0.27.1+cu121; sys_platform == 'linux' or sys_platform == 'win32'
+# torchaudio>=2.11.0+cu121; sys_platform == 'linux' or sys_platform == 'win32'
 # onnxruntime-gpu>=1.20.0; sys_platform == 'linux' or sys_platform == 'win32'
 
 # DirectML支持 (Windows)
